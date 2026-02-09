@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>¿Quieres ser mi San Valentín? 💖</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      font-family: 'Arial', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      color: white;
+      text-align: center;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      max-width: 400px;
+    }
+
+    h1 {
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.1em;
+      margin-bottom: 30px;
+    }
+
+    button {
+      font-size: 1em;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      margin: 10px;
+      transition: 0.3s;
+    }
+
+    #yes {
+      background: #ff4d6d;
+      color: white;
+    }
+
+    #yes:hover {
+      background: #ff1e4d;
+    }
+
+    #no {
+      background: white;
+      color: #ff4d6d;
+      position: relative;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Para ti, mi vida 💖</h1>
+    <p>
+      Mi Poketsita linda, desde que llegaste a mi vida, todo es más bonito. Me siento feliz de estar a tu lado<br>
+      Este 14 de febrero quiero compartirlo contigo.<br><br>
+      <strong>¿Quieres ser mi San Valentín? 🌹</strong>
+    </p>
+
+    <button id="yes" onclick="sayYes()">Sí 💕</button>
+    <button id="no" onmouseover="moveButton()">No 🙈</button>
+  </div>
+
+  <script>
+    function sayYes() {
+      document.body.innerHTML = `
+        <div style="text-align:center; color:white;">
+          <h1>¡Sabía que dirías que sí! 😍💖</h1>
+          <p>Este San Valentín será especial contigo princesa 🌹</p>
+        </div>
+      `;
+    }
+
+    function moveButton() {
+      const noBtn = document.getElementById("no");
+      const x = Math.random() * 200 - 100;
+      const y = Math.random() * 200 - 100;
+      noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    }
+  </script>
+
+</body>
+</html>
